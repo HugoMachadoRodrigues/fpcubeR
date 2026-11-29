@@ -1,4 +1,4 @@
-# fpcubeR (development version)
+# fpcubeR 1.3.1
 
 * New readers for the remaining parts of the release:
   * `fpc_lineage()`: field identifiers across versions, with the version 1.0 parent and the status of every
