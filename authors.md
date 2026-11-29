@@ -8,7 +8,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/HugoMachadoRodrigues/fpcubeR/blob/main/inst/CITATION)
+[`inst/CITATION`](https://github.com/HugoMachadoRodrigues/fpcubeR/blob/v1.3.1/inst/CITATION)
 
 Rodrigues, H. (2026). Florida Pasture Cube v1.3: field-level time series
 of persistent pasture fields in Florida, 2016-2026 \[Data set\]. Zenodo.
