@@ -197,6 +197,10 @@
 <strong>Weather:</strong> PRISM 5-day rainfall, mean, minimum and maximum temperature, and maximum vapour-pressure deficit.</li>
 </ul>
 <p><strong>Gap-filling.</strong> Optical gaps of up to 30 days are filled by linear interpolation and flagged. An interpolated value uses the next observation, so it must not be used in forecasts or any analysis that has to be causal. <code><a href="reference/fpc_composites.html">fpc_composites()</a></code> sets these values to <code>NA</code> by default.</p>
+<p><strong>How it is built.</strong> Each source is reduced to one record per field and acquisition, screened and composited on the 5-day calendar. Static layers become field attributes, and labels keep their own unit and date.</p>
+<div class="float">
+<img src="reference/figures/fpcube-workflow.png" alt="How the Florida Pasture Cube is built: one lane per source, from the public archives to the release files, the validation, the benchmark and Zenodo."><div class="figcaption">How the Florida Pasture Cube is built: one lane per source, from the public archives to the release files, the validation, the benchmark and Zenodo.</div>
+</div>
 <p><strong>Files on Zenodo.</strong></p>
 <table class="table">
 <colgroup>
@@ -274,6 +278,10 @@
 </tr>
 </tbody>
 </table>
+<p><strong>How the files fit together.</strong> <code>field_id</code> (and its integer form <code>fid</code>) identifies a field in every file, <code>county_fips</code> joins the county drought maps, and the benchmark samples point to rows of <code>fields.parquet</code> and periods of the cube. The last line of each box names the function that reads the file.</p>
+<div class="float">
+<img src="reference/figures/fpcube-data-model.png" alt="The release as linked tables: each file with its key columns and main columns, the keys that join them and the functions that read them."><div class="figcaption">The release as linked tables: each file with its key columns and main columns, the keys that join them and the functions that read them.</div>
+</div>
 </div>
 <div class="section level2">
 <h2 id="functions">Functions<a class="anchor" aria-label="anchor" href="#functions"></a>

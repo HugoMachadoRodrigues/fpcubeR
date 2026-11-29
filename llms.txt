@@ -133,6 +133,18 @@ has to be causal.
 [`fpc_composites()`](https://hugomachadorodrigues.github.io/fpcubeR/reference/fpc_composites.md)
 sets these values to `NA` by default.
 
+**How it is built.** Each source is reduced to one record per field and
+acquisition, screened and composited on the 5-day calendar. Static
+layers become field attributes, and labels keep their own unit and date.
+
+![How the Florida Pasture Cube is built: one lane per source, from the
+public archives to the release files, the validation, the benchmark and
+Zenodo.](reference/figures/fpcube-workflow.png)
+
+How the Florida Pasture Cube is built: one lane per source, from the
+public archives to the release files, the validation, the benchmark and
+Zenodo.
+
 **Files on Zenodo.**
 
 | Part (`fpc_download(what = )`) | File(s) | Size |
@@ -147,6 +159,19 @@ sets these values to `NA` by default.
 | `"benchmark"` | `benchmark.zip` → samples, results and predictions of the benchmark | 27 MB |
 | `"stac"`, `"docs"` | STAC catalog, `DATASHEET.md` and checksums | \< 1 MB |
 | `"cube"` | `cube.zarr.zip`, the same composites as a Zarr store, for Python | 2.5 GB |
+
+**How the files fit together.** `field_id` (and its integer form `fid`)
+identifies a field in every file, `county_fips` joins the county drought
+maps, and the benchmark samples point to rows of `fields.parquet` and
+periods of the cube. The last line of each box names the function that
+reads the file.
+
+![The release as linked tables: each file with its key columns and main
+columns, the keys that join them and the functions that read
+them.](reference/figures/fpcube-data-model.png)
+
+The release as linked tables: each file with its key columns and main
+columns, the keys that join them and the functions that read them.
 
 ## Functions
 

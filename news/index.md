@@ -13,6 +13,8 @@
     samples, results, predictions and run information of the three
     benchmark tasks; the task 1 samples get field identifiers and dates.
 - The example data now include these tables for the nine example fields.
+- README: diagrams of how the data set is built and of how the release
+  files fit together.
 
 ## fpcubeR 1.3.0
 
