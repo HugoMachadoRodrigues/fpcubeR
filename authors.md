@@ -24,14 +24,14 @@ https://doi.org/10.5281/zenodo.24542431
     }
 
 Rodrigues, H. (2026). fpcubeR: Read the Florida Pasture Cube. R package
-version 1.3.0. Zenodo. https://doi.org/10.5281/zenodo.24543603
+version 1.3.1. Zenodo. https://doi.org/10.5281/zenodo.24543602
 
     @Manual{,
       title = {fpcubeR: Read the Florida Pasture Cube},
       author = {Hugo Rodrigues},
       year = {2026},
-      note = {R package version 1.3.0},
+      note = {R package version 1.3.1},
       publisher = {Zenodo},
-      doi = {10.5281/zenodo.24543603},
-      url = {https://doi.org/10.5281/zenodo.24543603},
+      doi = {10.5281/zenodo.24543602},
+      url = {https://doi.org/10.5281/zenodo.24543602},
     }

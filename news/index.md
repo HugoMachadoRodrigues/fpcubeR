@@ -1,6 +1,6 @@
 # Changelog
 
-## fpcubeR (development version)
+## fpcubeR 1.3.1
 
 - New readers for the remaining parts of the release:
   - [`fpc_lineage()`](https://hugomachadorodrigues.github.io/fpcubeR/reference/fpc_lineage.md):
