@@ -1,6 +1,6 @@
 #' Zenodo record of the Florida Pasture Cube data
 #'
-#' The record identifier of the version 1.3 data set on Zenodo (DOI 10.5281/zenodo.24542431).
+#' The record identifier of the version 1.3.1 data set on Zenodo (DOI 10.5281/zenodo.24702238).
 #' [fpc_files()] and [fpc_download()] use it by default.
 #'
 #' @format A character string.
@@ -8,7 +8,7 @@
 #' @examples
 #' fpc_record
 #' paste0("https://zenodo.org/records/", fpc_record)
-fpc_record <- "24542431"
+fpc_record <- "24702238"
 
 #' List the files of the Florida Pasture Cube on Zenodo
 #'

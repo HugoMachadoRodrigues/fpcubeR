@@ -21,7 +21,7 @@ pasture condition and hurricane labels.
 \item Try it without downloading: \code{\link[=fpc_example_dir]{fpc_example_dir()}}.
 }
 
-Data: CC BY 4.0, DOI 10.5281/zenodo.24542431. Cite the data set when you use it.
+Data: CC BY 4.0, DOI 10.5281/zenodo.24702238. Cite the data set when you use it.
 }
 \seealso{
 Useful links:

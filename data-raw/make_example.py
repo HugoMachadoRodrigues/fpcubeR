@@ -1,10 +1,10 @@
-"""Builds inst/extdata/fpcube_example from a local copy of the Florida Pasture Cube v1.3 release.
+"""Builds inst/extdata/fpcube_example from a local copy of the Florida Pasture Cube v1.3.1 release.
 
 Nine fields (three per tier, in Hardee, DeSoto and Highlands counties), their composites for 2021-2023, optical
 and radar observations for 2022, the labels of their counties, and their rows of the lineage, validation and
 benchmark tables. The lineage also keeps one Hardee field split off a version 1.0 field, that parent, and one
 removed identifier, so that every status appears; the summary tables of validation and benchmark are copied whole.
-  python data-raw/make_example.py /path/to/release/v1.3
+  python data-raw/make_example.py /path/to/release/v1.3.1
 """
 import os
 import shutil

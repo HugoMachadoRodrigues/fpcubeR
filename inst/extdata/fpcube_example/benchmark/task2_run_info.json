@@ -1,10 +1,20 @@
 {
   "task": "task2",
   "code": {
-    "commit": "5e886d7",
-    "code_modified_since_commit": true,
-    "code_sha256_16": "1a5eb14ada85067b"
+    "commit": "ec0943e",
+    "code_modified_since_commit": false,
+    "note": "run before this commit was made; the files under src/fpcube/benchmark were not changed between the run and the commit (fpcube 1.3.7)"
   },
-  "started": "2026-11-25 12:41:22",
-  "finished": "2026-11-25 13:19:20"
+  "started": "2026-11-30 14:13",
+  "finished": "2026-11-30 16:44",
+  "alignment": "the 5-day period that contains the event is in neither window (six periods before, six after)",
+  "previous": {
+    "release": "v1.3",
+    "code": {
+      "commit": "5e886d7",
+      "code_modified_since_commit": true,
+      "code_sha256_16": "1a5eb14ada85067b"
+    },
+    "alignment": "windows aligned to the first period starting on or after the event date"
+  }
 }

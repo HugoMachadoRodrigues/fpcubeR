@@ -1,3 +1,9 @@
+# fpcubeR 1.3.2
+
+* Reads version 1.3.1 of the Florida Pasture Cube (DOI 10.5281/zenodo.24702238): the Task 2 benchmark results and
+  the Hurricane Ian composite changes use corrected event windows, with the 5-day period that contains the event in
+  neither window. Every other data file is identical to version 1.3. The example data are updated.
+
 # fpcubeR 1.3.1
 
 * New readers for the remaining parts of the release:

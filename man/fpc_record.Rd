@@ -10,7 +10,7 @@ A character string.
 fpc_record
 }
 \description{
-The record identifier of the version 1.3 data set on Zenodo (DOI 10.5281/zenodo.24542431).
+The record identifier of the version 1.3.1 data set on Zenodo (DOI 10.5281/zenodo.24702238).
 \code{\link[=fpc_files]{fpc_files()}} and \code{\link[=fpc_download]{fpc_download()}} use it by default.
 }
 \examples{
