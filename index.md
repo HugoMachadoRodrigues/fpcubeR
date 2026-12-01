@@ -1,7 +1,7 @@
 # fpcubeR
 
 [![Data
-DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24542431.svg)](https://doi.org/10.5281/zenodo.24542431)
+DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24702238.svg)](https://doi.org/10.5281/zenodo.24702238)
 [![Package
 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24543602.svg)](https://doi.org/10.5281/zenodo.24543602)
 [![License:
@@ -33,7 +33,7 @@ series.
 
 |  |  |
 |----|----|
-| Data | Zenodo, [10.5281/zenodo.24542431](https://doi.org/10.5281/zenodo.24542431), CC BY 4.0 |
+| Data | Zenodo, [10.5281/zenodo.24702238](https://doi.org/10.5281/zenodo.24702238), CC BY 4.0 |
 | Processing code (Python) | [github.com/HugoMachadoRodrigues/fpcube](https://github.com/HugoMachadoRodrigues/fpcube), [10.5281/zenodo.24542303](https://doi.org/10.5281/zenodo.24542303) |
 | This package | MIT licence, [10.5281/zenodo.24543602](https://doi.org/10.5281/zenodo.24543602); documentation at [hugomachadorodrigues.github.io/fpcubeR](https://hugomachadorodrigues.github.io/fpcubeR/) |
 | Python | the module `fpcube.read` of the processing code reads the fields, composites, observations and labels (from version 1.3.1) and the lineage, validation and benchmark tables (from version 1.3.2) |
@@ -918,14 +918,14 @@ fpc_map_fields(fa, fill = "ndvi_spring") + ggplot2::scale_fill_viridis_c()
 
 If you use the data, cite the data set:
 
-> Rodrigues, H. (2026). Florida Pasture Cube v1.3: field-level time
+> Rodrigues, H. (2026). Florida Pasture Cube v1.3.1: field-level time
 > series of persistent pasture fields in Florida, 2016–2026 \[Data
-> set\]. Zenodo. <https://doi.org/10.5281/zenodo.24542431>
+> set\]. Zenodo. <https://doi.org/10.5281/zenodo.24702238>
 
 If you use this package, cite it as:
 
 > Rodrigues, H. (2026). fpcubeR: read the Florida Pasture Cube in R
-> (version 1.3.1) \[Software\]. Zenodo.
+> (version 1.3.2) \[Software\]. Zenodo.
 > <https://doi.org/10.5281/zenodo.24543602>
 
 If you use the processing code, cite fpcube

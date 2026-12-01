@@ -34,7 +34,7 @@ condition and hurricane labels.
 - Try it without downloading:
   [`fpc_example_dir()`](https://hugomachadorodrigues.github.io/fpcubeR/reference/fpc_example_dir.md).
 
-Data: CC BY 4.0, DOI 10.5281/zenodo.24542431. Cite the data set when you
+Data: CC BY 4.0, DOI 10.5281/zenodo.24702238. Cite the data set when you
 use it.
 
 ## See also
