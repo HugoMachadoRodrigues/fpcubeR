@@ -1,6 +1,10 @@
 url: https://hugomachadorodrigues.github.io/fpcubeR/
 
 template:
+  light-switch: true
+  includes:
+    # The site has its own light and dark themes; ask Dark Reader not to re-colour it
+    in_header: <meta name="darkreader-lock">
   opengraph:
     image:
       src: man/figures/logo.png
@@ -20,7 +24,7 @@ authors:
 navbar:
   structure:
     left: [intro, reference, news]
-    right: [search, github]
+    right: [search, github, lightswitch]
 
 reference:
 - title: Get the data
