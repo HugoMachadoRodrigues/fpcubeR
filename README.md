@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Edit README.Rmd and run rmarkdown::render("README.Rmd"). -->
 
-# fpcubeR
+# fpcubeR <img src="man/figures/logo.png" alt="fpcubeR logo" align="right" height="139"/>
 
 [![Data
 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24702238.svg)](https://doi.org/10.5281/zenodo.24702238)

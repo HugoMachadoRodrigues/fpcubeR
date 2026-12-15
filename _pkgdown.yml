@@ -1,10 +1,21 @@
 url: https://hugomachadorodrigues.github.io/fpcubeR/
 
 template:
+  opengraph:
+    image:
+      src: man/figures/logo.png
+      alt: "fpcubeR package logo"
+    twitter:
+      creator: "@Hugo_MRodrigues"
+      card: summary_large_image
   bootstrap: 5
 
 home:
   title: "fpcubeR: read the Florida Pasture Cube in R"
+
+authors:
+  Hugo Rodrigues:
+    href: https://orcid.org/0000-0002-8070-8126
 
 navbar:
   structure:
