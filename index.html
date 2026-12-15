@@ -12,6 +12,11 @@
 <script src="deps/headroom-0.11.0/headroom.min.js"></script><script src="deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="deps/search-1.0.0/fuse.min.js"></script><script src="deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="pkgdown.js"></script><meta property="og:title" content="fpcubeR: read the Florida Pasture Cube in R">
 <meta name="description" content="Downloads and reads the Florida Pasture Cube, a field-level data set of 62,847 persistent pasture fields in Florida with 5-day composites of Harmonized Landsat and Sentinel-2 reflectance and indices, Sentinel-1 backscatter and PRISM weather from 2016 to 2026, per-acquisition observation tables, drought, pasture condition and hurricane labels, and the field lineage, validation and benchmark tables. Functions select fields, read composites with gap-filled optical values removed by default, join the county drought class, compute anomalies against each field's own climatology and plot field time series.">
 <meta property="og:description" content="Downloads and reads the Florida Pasture Cube, a field-level data set of 62,847 persistent pasture fields in Florida with 5-day composites of Harmonized Landsat and Sentinel-2 reflectance and indices, Sentinel-1 backscatter and PRISM weather from 2016 to 2026, per-acquisition observation tables, drought, pasture condition and hurricane labels, and the field lineage, validation and benchmark tables. Functions select fields, read composites with gap-filled optical values removed by default, join the county drought class, compute anomalies against each field's own climatology and plot field time series.">
+<meta property="og:image" content="https://hugomachadorodrigues.github.io/fpcubeR/reference/figures/logo.png">
+<meta property="og:image:alt" content="fpcubeR package logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@Hugo_MRodrigues">
+<meta name="twitter:site" content="@Hugo_MRodrigues">
 </head>
 <body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
@@ -47,8 +52,10 @@
 </nav><div class="container template-home">
 <div class="row">
   <main id="main" class="col-md-9"><div class="section level1">
-<div class="page-header"><h1 id="fpcuber">fpcubeR<a class="anchor" aria-label="anchor" href="#fpcuber"></a>
-</h1></div>
+<div class="page-header">
+<img src="logo.png" class="logo" alt=""><h1 id="fpcuber-">fpcubeR <a class="anchor" aria-label="anchor" href="#fpcuber-"></a>
+</h1>
+</div>
 <p><a href="https://doi.org/10.5281/zenodo.24702238" class="external-link"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24702238.svg" alt="Data DOI"></a> <a href="https://doi.org/10.5281/zenodo.24543602" class="external-link"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24543602.svg" alt="Package DOI"></a> <a href="LICENSE.html"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a> <a href="https://github.com/HugoMachadoRodrigues/fpcubeR/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/HugoMachadoRodrigues/fpcubeR/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a></p>
 <p><code>fpcubeR</code> downloads and reads the <strong>Florida Pasture Cube</strong> in R.</p>
 <p>The Florida Pasture Cube describes <strong>62,847 persistent pasture fields in Florida</strong> (0.98 million ha) every 5 days from January 2016 to October 2026. For each field it holds:</p>
@@ -1025,7 +1032,8 @@
 <div class="developers">
 <h2 data-toc-skip>Developers</h2>
 <ul class="list-unstyled">
-<li>Hugo Rodrigues <br><small class="roles"> Author, maintainer, copyright holder </small> <a href="https://orcid.org/0000-0002-8070-8126" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a>  </li>
+<li>
+<a href="https://orcid.org/0000-0002-8070-8126" class="external-link">Hugo Rodrigues</a> <br><small class="roles"> Author, maintainer, copyright holder </small> <a href="https://orcid.org/0000-0002-8070-8126" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a>  </li>
 </ul>
 </div>
 
@@ -1036,7 +1044,7 @@
 
 
     <footer><div class="pkgdown-footer-left">
-  <p>Developed by Hugo Rodrigues.</p>
+  <p>Developed by <a href="https://orcid.org/0000-0002-8070-8126" class="external-link">Hugo Rodrigues</a>.</p>
 </div>
 
 <div class="pkgdown-footer-right">

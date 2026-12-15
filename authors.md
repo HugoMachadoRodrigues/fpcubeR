@@ -2,13 +2,14 @@
 
 ## Authors
 
-- **Hugo Rodrigues**. Author, maintainer, copyright holder.
+- **[Hugo Rodrigues](https://orcid.org/0000-0002-8070-8126)**. Author,
+  maintainer, copyright holder.
   [](https://orcid.org/0000-0002-8070-8126)
 
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/HugoMachadoRodrigues/fpcubeR/blob/v1.3.2/inst/CITATION)
+[`inst/CITATION`](https://github.com/HugoMachadoRodrigues/fpcubeR/blob/main/inst/CITATION)
 
 Rodrigues, H. (2026). Florida Pasture Cube v1.3.1: field-level time
 series of persistent pasture fields in Florida, 2016-2026 \[Data set\].
